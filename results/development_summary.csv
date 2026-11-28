@@ -1,0 +1,13 @@
+wave,measure,method,value,n,unit
+1,relevant_strict,evidence,22,24,correct
+1,relevant_strict,random,23,24,correct
+1,relevant_strict,permuted_action,23,24,correct
+1,mae_at_10,direct_random,10.00,6,percentage_points
+1,mae_at_10,evidence,30.63,6,percentage_points
+1,mae_at_10,random,30.04,6,percentage_points
+1,relevant_strict,menu_interviewer,23,24,correct
+2,relevant_strict,decision_gated_evidence,12,12,correct
+2,relevant_strict,decision_gated_random,12,12,correct
+2,relevant_strict,ungated_random,12,12,correct
+2,changed_selected_decision,decision_gated_evidence,12,12,selected
+2,changed_selected_decision,ungated_random,8,12,selected

@@ -1,0 +1,46 @@
+{
+  "status": "development",
+  "tested_configurations": [
+    "Sol low",
+    "Sol medium",
+    "Sol high",
+    "Sol max",
+    "Astra medium",
+    "Luna medium"
+  ],
+  "first_wave": {
+    "situations": 4,
+    "configurations": 6,
+    "dialogue_blocks": 24,
+    "start": "unstructured",
+    "candidates_per_situation": 3,
+    "arms": [
+      "evidence-conditioned",
+      "uniform-blocked random",
+      "selected-action permutation"
+    ],
+    "seed": 91374
+  },
+  "second_wave": {
+    "situations": 2,
+    "dialogue_blocks": 12,
+    "arms": [
+      "decision-gated evidence",
+      "decision-gated random",
+      "ungated random",
+      "ungated evidence"
+    ],
+    "seed": 84031
+  },
+  "measurement": {
+    "primary": "absolute error in independent task success",
+    "criterion": "5 independent templates; 2 repeated trials each per configuration",
+    "budgets": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "final_test_frozen": false
+  }
+}
