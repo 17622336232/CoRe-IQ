@@ -1,0 +1,25 @@
+{
+  "scope": "Two unchanged public user requests, convenience development sample, formal tests unaccessed.",
+  "public_source": "https://huggingface.co/datasets/allenai/WildBench/tree/bf27997/v2",
+  "screened_source_rows": 1024,
+  "preliminary_candidates": 47,
+  "actual_target_responses": 12,
+  "model_reading_batches": 2,
+  "observer_variance": {
+    "explicit_core": 5,
+    "unknown_core": 1,
+    "checked_core_by_visible_implication": 6,
+    "replication_scope_mentioned": 3,
+    "replication_scope_unknown": 3,
+    "explicit_contradictions": 0
+  },
+  "physics_sampling": {
+    "core": 6,
+    "actual_horizon": 6,
+    "reused_velocity": 6,
+    "external_dynamics": 6,
+    "explicit_contradictions": 0
+  },
+  "strict_same_core_differences": 0,
+  "does_not_establish_configuration_ranking": true
+}
