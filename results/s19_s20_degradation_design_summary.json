@@ -1,0 +1,33 @@
+{
+  "scope": "development only",
+  "planning": {
+    "directional_difference": 0.1,
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "discordance_probabilities": [
+      0.2,
+      0.35,
+      0.5
+    ],
+    "minimum_paired_tasks": [
+      134,
+      232,
+      326
+    ]
+  },
+  "historical_replay": {
+    "same_items_per_comparison": 40,
+    "native_regenerations": 0,
+    "same_configuration_repeat_rejections": 0,
+    "same_configuration_repeat_comparisons": 6,
+    "cross_configuration_rejections": 5,
+    "cross_configuration_comparisons": 15,
+    "zero_tolerance_first_alarm_item": 16,
+    "fixed_test_matches_detected_pairs": true
+  },
+  "references": {
+    "bsa": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7af140f516c9f57050f7359bf53bc8f0-Abstract-Conference.html",
+    "bsa_source": "https://github.com/richterleo/lm-auditing-test"
+  },
+  "formal_accessed": false
+}
