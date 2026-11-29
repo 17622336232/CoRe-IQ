@@ -1,0 +1,74 @@
+{
+  "scope": "User-authorized public development aggregates; no raw receipts. Formal confirmation not accessed or frozen.",
+  "configuration_count": 6,
+  "target_model_calls": 102,
+  "reader_batches": 18,
+  "conditional_repeat": {
+    "archived_first_replies": 96,
+    "nondegenerate": 19,
+    "dominant_source_rows": 9,
+    "exact_profile_permutation_p": 0.325
+  },
+  "decision_value": {
+    "first_replies": 48,
+    "independent_readers": 8,
+    "quote_fields_original": 372,
+    "quote_fields_narrow_markup_replay": 384,
+    "matched_same_correct_repeats": 22,
+    "repeat_covariance": 0,
+    "strictly_matched_same_coverage_count_pairs": 86,
+    "value_differences": 0
+  },
+  "cue": {
+    "new_ordinary_replies": 18,
+    "reused_replies": 18,
+    "blind_batches": 6,
+    "same_correct_pairs": 16,
+    "mean_recoverable_value_ordinary": 1,
+    "mean_recoverable_value_explicit": 0.892857,
+    "cross_wave": true
+  },
+  "real_grouped": {
+    "openings": 6,
+    "followups": 12,
+    "reader_batches": 2,
+    "paired_verified": 5
+  },
+  "real_drain": {
+    "openings": 6,
+    "followups": 12,
+    "reader_batches": 2,
+    "strict_paired_verified": 1,
+    "anchored_short_quote_replay_paired_verified": 6,
+    "post_observation_replay": true
+  },
+  "offline_rule": {
+    "unique_worlds": 208,
+    "covered": 36,
+    "errors_among_covered": 0,
+    "new_model_calls": 0
+  },
+  "two_query_mae_pp": {
+    "historical": {
+      "candidate": 29.189,
+      "random_direct": 10.208
+    },
+    "disjoint_binary": {
+      "candidate": 17.001,
+      "random_direct": 4.167
+    },
+    "arc_complete": {
+      "candidate": 35.164,
+      "random_direct": 11.111
+    },
+    "graded": {
+      "candidate": 21.528,
+      "random_direct": 8.333
+    }
+  },
+  "human_blind_labels": {
+    "received": 0,
+    "planned_cards": 72
+  },
+  "core_acceptance_completed": false
+}

@@ -120,5 +120,32 @@
       "solution_count": 3400,
       "scope": "Published human localization in math solution archive, not human labels for CoRe-IQ natural replies"
     }
+  },
+  "s4": {
+    "status": "development",
+    "uses_formal_data": false,
+    "registered_targets": {
+      "decision_worlds": 48,
+      "plain_cue_comparison": 18,
+      "grouped_source_openings_and_followups": 18,
+      "pdb_source_openings_and_followups": 18
+    },
+    "registered_auxiliary_reader_batches": {
+      "decision_worlds": 8,
+      "plain_cue_comparison": 6,
+      "grouped": 2,
+      "pdb": 2
+    },
+    "target_query_budgets": [
+      1,
+      2
+    ],
+    "replays_per_fold": 24,
+    "holdout": "Entire model configuration and two entire natural scenario families; common and disjoint pool/evaluation task roles.",
+    "official_public_origins": [
+      "https://github.com/scikit-learn/scikit-learn/issues/33085",
+      "https://github.com/pytorch/ci-infra/issues/535",
+      "https://kubernetes.io/docs/reference/kubernetes-api/policy/pod-disruption-budget-v1/"
+    ]
   }
 }
