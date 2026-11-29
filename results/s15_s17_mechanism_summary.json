@@ -1,0 +1,38 @@
+{
+  "scope": "development",
+  "sql": {
+    "gpt_replies": 24,
+    "reader_batches": 2,
+    "correct_recommendations": 24,
+    "verified_relationships": 23,
+    "contradicted": 0,
+    "unknown": 1,
+    "sqlite_and_python_agreed": true
+  },
+  "local_independent_criterion": {
+    "local_turns": 16,
+    "after_terminal_suffix_scored": 12,
+    "graded_floor": true,
+    "calibrated_rank": false
+  },
+  "open_clarification": {
+    "gpt_replies": 12,
+    "reader_batches": 2,
+    "cautious_replies": 12,
+    "primary_gate": false,
+    "independent_codex_readers": 2,
+    "independent_fact_agreement": [
+      23,
+      24
+    ],
+    "explicit_facts": 12,
+    "unclear_facts": 10,
+    "absent_facts": 2
+  },
+  "native_context_audit": {
+    "scope": "S4-S6, S11, S15, S17 natural reply bodies only",
+    "checked": 180,
+    "visible_marker_asides": 4
+  },
+  "formal_accessed": false
+}
