@@ -90,6 +90,35 @@
       "source_only_cards": 18,
       "consensus_optional": 4,
       "completed_human_labels": 0
+    },
+    "matched_followups": {
+      "target_replies": 24,
+      "transport": 12,
+      "tutoring": 12
+    },
+    "graded_independent": {
+      "registered": 48,
+      "scored": 48,
+      "full_grade": 38,
+      "validity_gate_passed": false
+    },
+    "arc_development": {
+      "registered": 24,
+      "scored": 22,
+      "exact_correct": 14,
+      "unknown": 2
+    },
+    "cross_source": {
+      "mechanisms": 3,
+      "tasks": 12,
+      "registered": 72,
+      "scored": 72,
+      "correct": 47,
+      "stable_nonlowest_pairs": 0
+    },
+    "human_first_error_archive": {
+      "solution_count": 3400,
+      "scope": "Published human localization in math solution archive, not human labels for CoRe-IQ natural replies"
     }
   }
 }
