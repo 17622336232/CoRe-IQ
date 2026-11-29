@@ -1,0 +1,31 @@
+{
+  "scope": "Independent reference-order transport on three completed development source panels, no new queries or formal data.",
+  "criterion_tasks": {
+    "cross_source": 12,
+    "graded": 8,
+    "public_arc_complete": 3
+  },
+  "all_profile_pairs": 15,
+  "same_strict_direction_in_all_three": 6,
+  "same_strict_direction_after_every_single_shared_item_deletion": 5,
+  "stable_pairs_all_against_single_distinct_configuration": true,
+  "stable_pairs_excluding_that_configuration": 0,
+  "held_source_order_accuracy_range_over_all_equal_training_optima": {
+    "cross_source": [
+      9,
+      9,
+      9
+    ],
+    "graded": [
+      9,
+      11,
+      12
+    ],
+    "public_arc": [
+      6,
+      8,
+      9
+    ]
+  },
+  "limits": "Ranks evaluated only on strictly resolved pairs; source panels not random samples and ARC incomplete task not imputed."
+}
