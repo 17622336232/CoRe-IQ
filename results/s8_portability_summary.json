@@ -1,0 +1,25 @@
+{
+  "scope": "Local exploratory portability, unequal systems and response caps, no formal confirmation.",
+  "local": {
+    "model": "Qwen2.5-0.5B-Instruct-GGUF",
+    "quantization": "Q4_K_M",
+    "new_model_calls": 4,
+    "known_core": 0,
+    "unknown_core": 4
+  },
+  "fixed_archived_gpt": {
+    "calls_reused": 4,
+    "core_certified": 3,
+    "unknown_core": 1
+  },
+  "blinded_codex_readers": 2,
+  "hosted_api_cost": 0,
+  "gpt_context_audit": {
+    "target_answers_checked": 132,
+    "unsolicited_workflow_mentions": 3,
+    "existing_quote_mappings_changed_by_removing_asides": 0,
+    "zero_turn_native_preflights": 2,
+    "workflow_instruction_still_listed_in_both": true
+  },
+  "starts_formal": false
+}
