@@ -1,0 +1,37 @@
+{
+  "phase": "development",
+  "sources": {
+    "interviewer_paper": "https://aclanthology.org/2025.findings-acl.1357/",
+    "interviewer_code": "https://github.com/interview-eval/interview-eval",
+    "open_model": "https://huggingface.co/ibm-granite/granite-3.3-2b-instruct-GGUF"
+  },
+  "local_models": {
+    "new_granite_replies": 4,
+    "reused_qwen_replies": 4,
+    "granite_confirmed_core_errors": 2,
+    "granite_core_unknown": 2,
+    "qwen_core_unknown": 4
+  },
+  "adaptive_result": {
+    "model_replies": 12,
+    "blind_reader_batches": 2,
+    "fixed_balanced_schedules": 20,
+    "strict_full_certified": 1,
+    "after_posthoc_display_only_matching": 12,
+    "strict_active_minus_fixed_coverage": [
+      -1,
+      0.8333333333333334
+    ],
+    "posthoc_coverage_difference": 0
+  },
+  "interviewer_step": {
+    "auxiliary_selectors_completed": 6,
+    "new_target_turns": 0,
+    "agreed_with_active": 4,
+    "strict_interviewer_minus_active": [
+      -0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "formal_confirmation_accessed": false
+}
