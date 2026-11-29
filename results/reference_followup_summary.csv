@@ -1,0 +1,9 @@
+scope,query_budget,method,mae_pp_lower,mae_pp_upper,interpretation
+historical_fixed,2,plus_evidence,29.220,29.220,observed_development
+historical_fixed,2,random_direct,10.625,10.625,observed_development
+new_disjoint_pilot,2,plus_evidence,16.519,16.519,observed_development
+new_disjoint_pilot,2,context_correctness,16.583,16.583,observed_development
+new_disjoint_pilot,2,random_direct,4.514,4.514,observed_development
+challenge_followup,2,plus_evidence,23.243,26.607,all_hypothetical_completions
+challenge_followup,2,random_direct,5.556,13.889,all_hypothetical_completions
+challenge_followup,2,plus_evidence_minus_random_direct,9.354,21.051,paired_hypothetical_gap

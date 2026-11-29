@@ -43,7 +43,23 @@
     "new_pilot_reference_mechanisms": 6,
     "new_pilot_direct_mechanisms": 6,
     "role_split": "mechanism- and task-disjoint",
-    "oracle": "fixed dual-verified exact match"
+    "oracle": "fixed dual-verified exact match",
+    "new_pilot_completed_trials": 72,
+    "challenge_followup": {
+      "registered_trials": 18,
+      "scored_trials": 15,
+      "missing_after_bounded_retry": 3,
+      "criterion_mechanisms": 6,
+      "direct_mechanisms": 3,
+      "missing_sensitivity": "all eight hypothetical binary completions, never recorded as observed"
+    }
   },
-  "resource_policy": "ordinary included Codex access with existing quota reserve; local frozen baselines"
+  "resource_policy": "ordinary included Codex access with existing quota reserve; local frozen baselines",
+  "controls": {
+    "known_truth_triplets": 11,
+    "full_claim_batches": 12,
+    "rare_label_entries": 21,
+    "rare_label_blind_batches": 6,
+    "ranked_visible_labels_separate_exposure": true
+  }
 }
