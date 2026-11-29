@@ -1,0 +1,7 @@
+reference,query_budget,method,mae_pp
+historical_fixed,2,natural_plus_quality,16.667
+historical_fixed,2,training_median,16.667
+historical_fixed,2,random_direct,11.319
+independent_binary,2,natural_plus_quality,8.333
+independent_binary,2,training_median,8.333
+independent_binary,2,random_direct,4.861

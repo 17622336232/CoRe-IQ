@@ -61,5 +61,35 @@
     "rare_label_entries": 21,
     "rare_label_blind_batches": 6,
     "ranked_visible_labels_separate_exposure": true
+  },
+  "s3_development": {
+    "natural": {
+      "sources": 6,
+      "configurations": 6,
+      "first_reply_count": 36,
+      "target_attempts": 37,
+      "blinded_reader_batches": 12,
+      "double_observed_anchors": 108
+    },
+    "comparisons": {
+      "budgets": [
+        1,
+        2,
+        3
+      ],
+      "holdout": "whole source and model configuration",
+      "formal_confirmation": false
+    },
+    "controls": {
+      "same_correct_pairs": 85,
+      "strict_differences": 5,
+      "independent_response_level_errors": 1,
+      "strict_optional_differences": 0
+    },
+    "independent_annotation": {
+      "source_only_cards": 18,
+      "consensus_optional": 4,
+      "completed_human_labels": 0
+    }
   }
 }

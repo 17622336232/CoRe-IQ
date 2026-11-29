@@ -10,3 +10,5 @@ CoRe-IQ 研究自然首答中的可见推理，能否预测模型在独立任务
 - [S1 汇总](results/development_summary.csv) · [参照复测对照](results/reference_followup_summary.csv) · [V1 公开归档](archive/v1/README.md)
 
 这里发布研究章程、方法、配置和可公开统计。原始答复、运行回执和试验题面由本地复现包保管。
+
+S3 新自然先导已取得 36 份首答和 12 批双盲评审。最新结果见 [S3 汇总](results/s3_natural_summary.csv) 和 [进度](PROGRESS.md)。开发实验继续执行。
