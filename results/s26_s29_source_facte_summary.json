@@ -1,0 +1,28 @@
+{
+  "scope": "development",
+  "source_inventory": {
+    "distinct_public_source_items": 128,
+    "admitted_matched_pairs_among_reviewed": 0,
+    "new_target_calls": 0,
+    "all_items_semantically_reviewed": false
+  },
+  "facte_preference_component": {
+    "official_codex_auxiliary_calls": 20,
+    "sqlite_controls": {
+      "scenarios": 4,
+      "correct": 16,
+      "completed": 16,
+      "same_final_advice": true
+    },
+    "physical_countermodel": {
+      "source_cases": 1,
+      "correct": 4,
+      "completed": 4,
+      "true_archived_incorrect_fragment": true,
+      "formal_scope_and_repair_provided": true
+    },
+    "full_author_study_replication": false
+  },
+  "formal_confirmation_accessed": false,
+  "formal_confirmation_frozen": false
+}
