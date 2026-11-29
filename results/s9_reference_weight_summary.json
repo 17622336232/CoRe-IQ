@@ -1,0 +1,29 @@
+{
+  "phase": "development",
+  "hypothesis": "Opposite criterion directions reproduce on disjoint items",
+  "fixed_archived_analysis": {
+    "pairs": 15,
+    "weight_reversible_pairs": 1,
+    "strict_all_weights_after_one_deletion_three_banks": 5,
+    "strict_all_weights_after_one_deletion_five_strata": 0,
+    "strict_equal_five_strata_after_one_deletion": 9
+  },
+  "new_matched_items": 8,
+  "gpt_completions_scored": 16,
+  "g1_minus_g2_percentage_points": {
+    "graded": -18.75,
+    "arc": -50
+  },
+  "leave_one_item_gap_ranges": {
+    "graded": [
+      -25,
+      0
+    ],
+    "arc": [
+      -66.666667,
+      -33.333333
+    ]
+  },
+  "direction_reproduced": false,
+  "formal_accessed": false
+}
