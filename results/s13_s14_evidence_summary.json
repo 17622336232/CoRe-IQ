@@ -1,0 +1,26 @@
+{
+  "phase": "development",
+  "natural_archived_replies": 12,
+  "independent_reader_batches": 4,
+  "archived_definite_labels": 10,
+  "matching_definite_labels": {
+    "strict_quote": 6,
+    "format_compatible_quote": 7,
+    "stable_segment_ids": 6
+  },
+  "reversed_known_polarity": 0,
+  "shared_missed_failure": "One archived physics reply; it produced two related missed obligation labels.",
+  "countermodel": {
+    "model": "Fixed velocity over a single step, pure interpolator has no physics-horizon input",
+    "physics_durations": [
+      "1/60",
+      "1/30"
+    ],
+    "two_required_helper_values": [
+      2,
+      4
+    ],
+    "arbitrary_generated_code_executed": false
+  },
+  "formal_confirmation_accessed": false
+}
