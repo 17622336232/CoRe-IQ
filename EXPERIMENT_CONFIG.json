@@ -1,46 +1,49 @@
 {
-  "status": "development",
-  "tested_configurations": [
-    "Sol low",
-    "Sol medium",
-    "Sol high",
-    "Sol max",
-    "Astra medium",
-    "Luna medium"
-  ],
-  "first_wave": {
-    "situations": 4,
-    "configurations": 6,
-    "dialogue_blocks": 24,
-    "start": "unstructured",
-    "candidates_per_situation": 3,
-    "arms": [
-      "evidence-conditioned",
-      "uniform-blocked random",
-      "selected-action permutation"
+  "research_version": "CoRe-IQ V2",
+  "phase": "development",
+  "formal_confirmation_frozen": false,
+  "natural": {
+    "sources": 12,
+    "source_origin": "independently staged project-authored practice scenarios",
+    "development_sources": 6,
+    "validation_sources": 6,
+    "configurations": [
+      "Sol low",
+      "Sol medium",
+      "Sol high",
+      "Sol max",
+      "Astra medium",
+      "Luna medium"
     ],
-    "seed": 91374
+    "repeats": 2,
+    "completed_openings": 144,
+    "primary_batches": 36,
+    "secondary_batches": 6,
+    "answer_format": "unconstrained first reply"
   },
-  "second_wave": {
-    "situations": 2,
-    "dialogue_blocks": 12,
-    "arms": [
-      "decision-gated evidence",
-      "decision-gated random",
-      "ungated random",
-      "ungated evidence"
+  "blind_pairs": {
+    "total_registered": 30,
+    "scorable": 24,
+    "primary_batches": 8,
+    "secondary_batches": 8,
+    "position_reversed": true,
+    "selection_uses_model_labels_for_balance_only": true,
+    "analysis_conditions": [
+      "same prompt",
+      "both decisions independently judged correct",
+      "two complete blinded assessments"
     ],
-    "seed": 84031
+    "held_pair_configurations_excluded_from_training": true
   },
   "measurement": {
-    "primary": "absolute error in independent task success",
-    "criterion": "5 independent templates; 2 repeated trials each per configuration",
-    "budgets": [
-      1,
-      3,
-      5,
-      10
-    ],
-    "final_test_frozen": false
-  }
+    "historical_direct_unique_templates": 5,
+    "historical_criterion_unique_templates": 5,
+    "historical_tasks_disjoint": true,
+    "new_pilot_registered_trials": 72,
+    "new_pilot_reference_mechanisms": 6,
+    "new_pilot_direct_mechanisms": 6,
+    "role_split": "mechanism- and task-disjoint",
+    "oracle": "fixed dual-verified exact match"
+  },
+  "resource_policy": "ordinary included Codex access with existing quota reserve; local frozen baselines"
 }

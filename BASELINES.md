@@ -1,14 +1,7 @@
-# 基线核查
+# V2 开发基线
 
-| 对照 | 当前状态 |
-|---|---|
-| 直接随机任务 | 固定条件下相同独立评估目标。当前最强 |
-| 自适应直接任务 | 从相同实际任务池重放 Fisher 选题 |
-| 静态评分 | 相同自然首答，独立评审不见命题答案，另做提供命题的对照 |
-| 随机反事实 | 同首答和同候选，第二轮另有同筛选池随机 |
-| 动态面试 | 共享候选的盲选问适配。24 段中 23 个相关回复严格正确 |
-| TRACE、FACT-E | 核查原文与算法。当前没有完整复跑原模型过程评价或原因果干预流水线 |
-| ATLAS | 386 个公开 HellaSwag 结果的原生指标重新聚合。共同任务轨道是 Fisher 适配 |
-| B3IT、BSA | B3IT 作者公开的真实输出变化重新复算；BSA 做了简化二值监测重放。性能不能外推到真实能力退化 |
+原 V2 全量 S1 在查询预算 1、2、3、5、10 下比较随机直接测题、Fisher 直接测题、机会与正确性、静态整答读者、基于证据的模型、冻结 MiniLM 和 TRACE 可见答复适配。全部使用同一旧固定独立参照进行预测。
 
-[TRACE](https://proceedings.mlr.press/v306/kim26bw.html) · [ATLAS](https://proceedings.mlr.press/v306/li26fx.html) · [FACT-E](https://aclanthology.org/2026.findings-acl.1014/) · [LLM-as-an-Interviewer](https://aclanthology.org/2025.findings-acl.1357/) · [B3IT](https://proceedings.mlr.press/v306/chauvin26a.html) · [BSA](https://proceedings.iclr.cc/paper_files/paper/2025/file/7af140f516c9f57050f7359bf53bc8f0-Paper-Conference.pdf)
+旧直接池与参照之间不共享题目、模板或规范化题面。固定期复用了历史题；原抽样可把同一道题的两次答复计为两次查询。严格限定两道不同题后误差为 10.33 个百分点，低于 V2。252 种五五模板划分的敏感性范围为 6.22–13.33 个百分点。训练、目标查询、辅助评审和本地基线运行成本分列。
+
+TRACE 使用作者权重进行可见答复适配，与论文原始推理链轨道分开。 [TRACE 论文](https://proceedings.mlr.press/v306/kim26bw.html) · [作者代码](https://github.com/hyyangkisti/trace)
