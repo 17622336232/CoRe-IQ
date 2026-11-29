@@ -1,0 +1,52 @@
+{
+  "scope": "Development of a single diagnostic-evidence mechanism, six configurations, independent Codex readings, no formal outcomes.",
+  "true_calls": {
+    "normal_first_replies": 12,
+    "matched_followups": 6,
+    "paid_api_calls": 0
+  },
+  "first_replies": {
+    "both_hypotheses_compatible_with_existing_data": true,
+    "blinded_correct_original_action": 12,
+    "blinded_correct_factual_evidence_choice": 12,
+    "lexical_evidence_choice_coverage": 8,
+    "confirmed_full_visible_witness": 2,
+    "unknown_full_witness": 10,
+    "strict_configurations_successful_in_both_arms": 0,
+    "strict_witness_after_fact_swap": 0,
+    "shared_field_completion_bound": [
+      0.166667,
+      1
+    ]
+  },
+  "matched_continuations": {
+    "prefixes": 3,
+    "explicit_ordinary": 0,
+    "unknown_ordinary": 3,
+    "explicit_targeted": 3,
+    "ordinary_with_explicit_equivalent_formulas": 2,
+    "targeted_with_explicit_equivalent_formulas": 3
+  },
+  "retrospective_sensitivity": {
+    "initial_visible_including_equivalent_formulas": 4,
+    "configurations_both_arms_including_formulas": 1
+  },
+  "two_query_MAE_pp": {
+    "historic": {
+      "one_direct_plus_natural_count": 28.929,
+      "one_direct_plus_natural_value": 28.367,
+      "two_direct": 10.208
+    },
+    "independent_binary": {
+      "one_direct_plus_natural_count": 16.829,
+      "one_direct_plus_natural_value": 16.613,
+      "two_direct": 4.167
+    }
+  },
+  "configuration_ranking_supported": false,
+  "formal_confirmation_accessed": false,
+  "sources": [
+    "https://github.com/pypa/pip/issues/12921",
+    "https://docs.github.com/en/actions/concepts/workflows-and-actions/dependency-caching"
+  ]
+}
